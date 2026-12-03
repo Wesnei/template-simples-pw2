@@ -1,6 +1,4 @@
-import Link from "next/link"
-import MyButton from "@/components/button"
-
+import { Button } from "@/components/ui/button"
 export default function Home(){
 
   return (
@@ -13,8 +11,7 @@ export default function Home(){
         Este é um site de exemplo criado com Next.js e Tailwind CSS.
       </p>
 
-      <MyButton />
-
+      <Button className="bg-yellow-400">MEU BOTÃO</Button>
     </main>
   )
 }
