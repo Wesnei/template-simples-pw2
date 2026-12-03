@@ -2,9 +2,9 @@ import Link from "next/link"
 
 export default function Menu(){
     return(
-        <header className="w-full border-b border-zinc-400 bg-zinc-500">
+        <header className="w-full border-b border-zinc-400 bg-black">
             <nav className="flex items-center justify-center">
-                <ul className="flex list-none gap-6 py-6 font-extrabold text-black">
+                <ul className="flex list-none gap-6 py-6 font-extrabold text-white">
                     <li>
                         <Link href="/">INÍCIO</Link>
                     </li>
