@@ -69,8 +69,8 @@ export default function ContactForm() {
 						</Label>
 						<Input
 							type="email"
-							id="email"
-							name="email"
+							id="e-mail"
+							name="e-mail"
 							placeholder="ailton@email.com"
 							className="mt-2"
 							required
